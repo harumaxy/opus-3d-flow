@@ -3,6 +3,8 @@
 Claude Opus 5.6 に直接 Blender を python で叩かせてモデリング->レンダリング確認ループさせる
 Tripo, Meshy 不要
 
+モデリングセッションでは、 Opus 5.6 の思考エフォートを `high` にすることを推奨
+
 ## 必要なもの
 - Blender
 - Claude Pro プラン (Opus 5.6)
