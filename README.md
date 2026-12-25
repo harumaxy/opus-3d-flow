@@ -1,6 +1,6 @@
 # Claude Opus 5.6 モデリングフロー
 
-Claude Opus 5.6 に直接 Blender を python で叩かせてモデリング->レンダリング確認ループさせる
+Claude Opus 5.6 に直接 Blender を python で叩かせてモデリング->レンダリング確認ループさせる <br/>
 Tripo, Meshy 不要
 
 モデリングセッションでは、 Opus 5.6 の思考エフォートを `high` にすることを推奨
@@ -15,7 +15,7 @@ Tripo, Meshy 不要
 あれば便利
 - gflow-cli (Claude に Nanobanana を叩かせる)
 
-Googleの自動化方針に反する可能性があるので、
+Googleの自動化方針に反する可能性があるので、<br/>
 怖い人は BAN されても困らない垢を使うか、正規手段を取ること推奨
 
 ## 重要方針
@@ -28,7 +28,7 @@ Googleの自動化方針に反する可能性があるので、
 
 ## 必要な参照画像
 
-コンセプト画像は GPT Image
+コンセプト画像は GPT Image<br/>
 画像編集は Nanobanana が得意かも
 
 Google アカウントで Google Flow にログインし、
